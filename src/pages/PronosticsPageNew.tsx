@@ -65,8 +65,8 @@ const PronosticsPageNew = () => {
           
           // Déterminer le statut basé sur le status de l'API
           let status: 'live' | 'upcoming' | 'finished';
-          if (aff.status === 'en cours') status = 'live';
-          else if (aff.status === 'terminé') status = 'finished';
+          if (aff.status === 'en cours' || aff.status === 'en_cours') status = 'live';
+          else if (aff.status === 'terminé' || aff.status === 'termine') status = 'finished';
           else status = 'upcoming';
           
           return {
