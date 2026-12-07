@@ -5,7 +5,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { HashRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import LutteursPage from "./pages/LutteursPage";
-import PronosticsPageNew from "./pages/PronosticsPageNew";
+import LiveScorePage from "./pages/LiveScorePage";
 import PronosticsPage from "./pages/PronosticsPage";
 import ChroniquesPage from "./pages/ChroniquesPage";
 import FAQPage from "./pages/FAQPage";
@@ -23,7 +23,8 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/lutteurs" element={<LutteursPage />} />
-          <Route path="/pronostics" element={<PronosticsPageNew />} />
+          <Route path="/pronostics" element={<LiveScorePage />} />
+          <Route path="/live-score" element={<LiveScorePage />} />
           <Route path="/chroniques" element={<ChroniquesPage />} />
           <Route path="/faq" element={<FAQPage />} />
           <Route path="/rejoindre" element={<RejoindrePage />} />

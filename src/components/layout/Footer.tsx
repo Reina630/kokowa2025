@@ -8,11 +8,11 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Sabre National */}
           <div>
-            <h3 className="font-heading text-lg font-bold mb-3" style={{ color: '#043A3A' }}>Sabre National 2025</h3>
+            <h3 className="font-heading text-lg font-bold mb-3" style={{ color: '#043A3A' }}>Sabre National 2026</h3>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li>46 e édition 50 e anniversaire</li>
-              <li>Tahoua, Niger</li>
-              <li>Un évènement culturel historique</li>
+              <li>47 e édition</li>
+              <li>Zinder, Niger</li>
+              <li>Propulsé par e-iman</li>
             </ul>
           </div>
 
@@ -22,7 +22,7 @@ const Footer = () => {
             <ul className="space-y-2 text-sm">
               <li><Link to="/" className="hover:text-primary" style={{ color: '#043A3A' }}>ACCUEIL</Link></li>
               <li><Link to="/lutteurs" className="hover:text-primary" style={{ color: '#043A3A' }}>LUTTEURS</Link></li>
-              <li><Link to="/pronostics" className="hover:text-primary" style={{ color: '#043A3A' }}>PRONOSTICS</Link></li>
+              <li><Link to="/pronostics" className="hover:text-primary" style={{ color: '#043A3A' }}>LIVE SCORE</Link></li>
               <li><Link to="/chroniques" className="hover:text-primary" style={{ color: '#043A3A' }}>HISTORIQUE</Link></li>
               <li><Link to="/faq" className="hover:text-primary" style={{ color: '#043A3A' }}>FAQ</Link></li>
             </ul>
@@ -32,7 +32,7 @@ const Footer = () => {
           <div>
             <h3 className="font-heading text-lg font-bold mb-3" style={{ color: '#043A3A' }}>Contact</h3>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li className="flex items-center gap-2"><MapPin size={16} className="text-primary" /> Tahoua, Niger</li>
+              <li className="flex items-center gap-2"><MapPin size={16} className="text-primary" /> Zinder, Niger</li>
               <li className="flex items-center gap-2"><Mail size={16} className="text-primary" /> iman@iman.ne</li>
               <li className="flex items-center gap-2"><Phone size={16} className="text-primary" /> +227 95 00 61 02</li>
             </ul>

@@ -15,39 +15,29 @@ const faqItems = [
       "Le Kokowa est la lutte traditionnelle nigérienne, un sport ancestral pratiqué depuis des siècles. C'est un symbole de force, d'honneur et de fierté nationale qui rassemble toutes les régions du Niger.",
   },
   {
-    question: "Comment fonctionne le système de pronostics ?",
+    question: "Qu'est-ce que le Live Score ?",
     answer:
-      "Avant chaque combat, vous pouvez sélectionner le lutteur que vous pensez voir gagner. Si votre pronostic est correct, vous gagnez des points. Plus vous accumulez de points, plus vous montez dans le classement général.",
+      "Le Live Score met en avant l'affrontement en cours : les deux lutteurs face à face, leur région et le nombre de likes reçus par chacun, actualisés automatiquement pendant la compétition.",
+  },
+  {
+    question: "Où puis-je voir l'historique des combats ?",
+    answer:
+      "La page Historique regroupe tous les affrontements du Kokowa : terminés, en direct et à venir, avec une recherche par lutteur et des filtres par statut ou par phase.",
   },
   {
     question: "Comment soutenir un lutteur ?",
     answer:
-      "Vous pouvez montrer votre soutien en cliquant sur le bouton 'Soutenir' sur la carte du lutteur. Vous pouvez également envoyer une récompense financière qui sera transmise directement au champion.",
+      "Sur la page Lutteurs, cliquez sur le cœur 'J'aime mon lutteur' pour lui montrer votre soutien instantanément. C'est immédiat, sans information supplémentaire à fournir.",
   },
   {
-    question: "Comment envoyer une récompense ?",
+    question: "Comment envoyer une récompense à un lutteur ?",
     answer:
-      "Cliquez sur 'Récompenser' sur la carte du lutteur, choisissez un montant prédéfini ou entrez un montant personnalisé. Le paiement se fait via les services de mobile money disponibles au Niger.",
+      "Depuis sa carte sur la page d'accueil, cliquez sur 'Gratifier', choisissez un montant prédéfini ou personnalisé. Le paiement se fait via les services de mobile money disponibles au Niger.",
   },
   {
-    question: "Quand se déroule le Sabre National 2025 ?",
+    question: "Quand se déroule le Sabre National ?",
     answer:
-      "La 46ème édition du Sabre National se tiendra à Tahoua. Les dates exactes et le programme complet seront annoncés prochainement sur cette plateforme.",
-  },
-  {
-    question: "Puis-je modifier mon pronostic après l'avoir soumis ?",
-    answer:
-      "Non, une fois votre pronostic validé, il ne peut plus être modifié. Assurez-vous de bien réfléchir avant de confirmer votre choix.",
-  },
-  {
-    question: "Comment sont calculés les points du classement ?",
-    answer:
-      "Chaque pronostic correct vous rapporte 100 points de base. Des bonus sont accordés pour les pronostics des phases finales : +50% en quarts de finale, +75% en demi-finale, et +100% pour la finale.",
-  },
-  {
-    question: "Y a-t-il des prix pour les meilleurs pronostiqueurs ?",
-    answer:
-      "Oui ! Les trois meilleurs pronostiqueurs du classement final recevront des récompenses spéciales, incluant des places VIP pour la prochaine édition du Sabre National.",
+      "La 47ème édition du Sabre National se tiendra à Zinder en 2026. Les dates exactes et le programme complet seront annoncés prochainement sur cette plateforme.",
   },
 ];
 
@@ -66,7 +56,7 @@ const FAQPage = () => {
               Questions Fréquentes
             </h1>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              Tout ce que vous devez savoir sur Kokowa 2025
+              Tout ce que vous devez savoir sur Kokowa 2026
             </p>
           </motion.div>
 
@@ -112,7 +102,7 @@ const FAQPage = () => {
               Vous n'avez pas trouvé la réponse à votre question ?
             </p>
             <motion.a
-              href="mailto:contact@kokowa.ne"
+              href="mailto:iman@iman.ne"
               whileTap={{ scale: 0.95 }}
               className="inline-block btn-hero-primary px-8 py-4"
             >

@@ -5,9 +5,10 @@ import { Link } from "react-router-dom";
 import { ChevronDown, Heart, MapPin, User, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import hero2 from "@/assets/hero2.jpeg";
-import hero3 from "@/assets/hero3.jpeg";
+import hero3 from "@/assets/hero3.jpg";
 import hero4 from "@/assets/hero4.jpeg";
 import hero1 from "@/assets/hero1.jpeg";
+import hero5 from "@/assets/hero5.jpg"
 import croixIcon from "@/assets/croix.png";
 import sabreIcon from "@/assets/sarbre.png";
 import Layout from "@/components/layout/Layout";
@@ -21,6 +22,7 @@ const images = [
   { src: hero3, alt: "Kokowa 3" },
   { src: hero4, alt: "Kokowa 4" },
   { src: hero1, alt: "Kokowa 5" },
+  //{src:hero5, alt: "kokowa 6"},
 ];
 
 function CarrouselImages() {
@@ -236,10 +238,10 @@ const Index = () => {
             alt={images[heroIndex].alt}
             className="w-full h-full object-cover transition-all duration-700"
           />
-          {/* Overlay gradient vert sombre pour effet vitre */}
-           <div className="absolute inset-0 bg-gradient-to-br from-[hsl(150,15%,12%)]/90 via-[hsl(150,15%,7%)]/80 to-background/70" /> 
-           <div className="absolute inset-0 bg-gradient-to-t from-background/50 via-background/30 to-background/10" /> 
-          <div className="absolute inset-0 bg-gradient-to-r from-background/30 via-transparent to-background/30" />    
+          {/* Vignette légère centrée sur le texte : la photo reste visible sur les bords */}
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_65%_55%_at_center,_hsl(150_15%_7%/0.55)_0%,_hsl(150_15%_7%/0.2)_55%,_transparent_80%)]" />
+          {/* Assombrissement bas pour la lisibilité des boutons et du scroll indicator */}
+          <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
         </div>
         {/* Dots navigation for hero carousel - en haut à droite */}
         <div className="absolute top-8 right-8 flex gap-2 z-20">
@@ -268,18 +270,18 @@ const Index = () => {
             <img src={sabreIcon} alt="Sabre" className="h-24 sm:h-32 md:h-44 lg:h-56 w-auto" />
             
             <div className="text-center">
-              <h1 className="font-heading text-3xl sm:text-5xl md:text-7xl lg:text-8xl font-bold uppercase tracking-tight mb-1 sm:mb-2 flex items-center justify-center gap-1.5 sm:gap-2 md:gap-3">
+              <h1 className="font-heading text-3xl sm:text-5xl md:text-7xl lg:text-8xl font-bold uppercase tracking-tight mb-1 sm:mb-2 flex items-center justify-center gap-1.5 sm:gap-2 md:gap-3 drop-shadow-[0_4px_16px_rgba(0,0,0,0.7)]">
                 <span className="text-foreground">KOKOWA</span>
-                <img src={croixIcon} alt="Croix du Sud" className="h-8 sm:h-12 md:h-16 lg:h-20 w-auto" />
+                <img src={croixIcon} alt="Croix du Sud" className="h-8 sm:h-12 md:h-16 lg:h-20 w-auto drop-shadow-[0_4px_16px_rgba(0,0,0,0.7)]" />
               </h1>
-              <h2 className="font-heading text-2xl sm:text-4xl md:text-6xl lg:text-7xl font-bold uppercase tracking-tight text-foreground mb-4 sm:mb-6">
-                TAHOUA 2025
+              <h2 className="font-heading text-2xl sm:text-4xl md:text-6xl lg:text-7xl font-bold uppercase tracking-tight text-foreground mb-4 sm:mb-6 drop-shadow-[0_4px_16px_rgba(0,0,0,0.7)]">
+                ZINDER 2026
               </h2>
             </div>
           </motion.div>
 
           {/* Ligne orange avant le paragraphe */}
-          <div className="font-heading text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-[#ff9900] mb-3 sm:mb-4 px-2">
+          <div className="font-heading text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-[#ff9900] mb-3 sm:mb-4 px-2 drop-shadow-[0_3px_12px_rgba(0,0,0,0.8)]">
             Labou sanni no zantchan kasa ne
           </div>
           {/* Subtitle */}
@@ -287,11 +289,11 @@ const Index = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
-            className="text-base sm:text-lg md:text-xl lg:text-2xl text-foreground/80 max-w-3xl mx-auto mb-8 sm:mb-10 font-body leading-relaxed px-4"
+            className="text-base sm:text-lg md:text-xl lg:text-2xl text-foreground/90 max-w-3xl mx-auto mb-8 sm:mb-10 font-body leading-relaxed px-4 drop-shadow-[0_2px_8px_rgba(0,0,0,0.75)]"
           >
             La plateforme de référence pour la lutte traditionnelle nigérienne.
             <br className="hidden md:block" />
-            Suivez vos lutteurs préférés, pronostiquez et soutenez vos champions.
+            Suivez vos lutteurs préférés et soutenez vos champions.
           </motion.p>
 
           {/* CTA Buttons */}
@@ -305,7 +307,7 @@ const Index = () => {
               to="/pronostics"
               className="btn-hero-primary w-full sm:w-auto text-center"
             >
-              Voir les pronostics
+              Voir les scores
             </Link>
             <Link
               to="/lutteurs"
@@ -334,6 +336,7 @@ const Index = () => {
       </section>
 
       {/* Aperçu Lutteurs */}
+      {false && (
       <section className="py-16 md:py-20 bg-card">
         <div className="container mx-auto px-4">
           <motion.div
@@ -792,9 +795,10 @@ const Index = () => {
           </AnimatePresence>
         </div>
       </section>
+      )}
 
       {/* Aperçu Pronostics - Match en cours */}
-      {currentMatch && (
+      {false && currentMatch && (
         <section className="py-16 md:py-20 bg-background">
           <div className="container mx-auto px-4">
             <motion.div

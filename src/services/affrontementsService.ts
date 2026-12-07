@@ -12,6 +12,11 @@ export interface Affrontement {
   cree_le: string;
   nb_votes_l1: number;
   nb_votes_l2: number;
+  // Scores de combat renvoyés par l'API lorsqu'ils sont renseignés.
+  score_l1?: number | string | null;
+  score_l2?: number | string | null;
+  score1?: number | string | null;
+  score2?: number | string | null;
 }
 
 export interface PronosticData {

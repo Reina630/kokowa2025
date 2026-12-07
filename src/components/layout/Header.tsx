@@ -1,9 +1,8 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Dialog, DialogTrigger, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
-import RejoindreForm from "@/components/RejoindreForm";
+import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { Mail, MapPin, Menu, Phone, X } from "lucide-react";
 import kokowaLogo from "@/assets/kokowa-logo.png";
 import kokowaLogo2 from "@/assets/kokowa-logo2.png";
 import bandeBg from "@/assets/bande.png";
@@ -11,14 +10,15 @@ import bandeBg from "@/assets/bande.png";
 const navItems = [
   { label: "ACCUEIL", path: "/" },
   { label: "LUTTEURS", path: "/lutteurs" },
-  { label: "PRONOSTICS", path: "/pronostics" },
-   { label: "Historique", path: "/chroniques" },
+  { label: "LIVE SCORE", path: "/pronostics" },
+  { label: "HISTORIQUE", path: "/chroniques" },
   { label: "FAQ", path: "/faq" },
 ];
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [contactOpen, setContactOpen] = useState(false);
   const location = useLocation();
 
   useEffect(() => {
@@ -55,7 +55,7 @@ const Header = () => {
             <Link to="/" className="flex-shrink-0 flex items-center gap-4">
               <img
                 src={kokowaLogo}
-                alt="Kokowa Sabre National Tahoua 2025"
+                alt="Kokowa Sabre National Zinder 2026"
                 className="h-12 md:h-16 w-auto"
               />
               {/* <img
@@ -80,21 +80,12 @@ const Header = () => {
                   {item.label}
                 </Link>
               ))}
-              <Dialog>
-                <DialogTrigger asChild>
-                  <button
-                    className="ml-4 bg-orange-500 hover:bg-orange-600 text-white font-heading font-bold uppercase tracking-tight rounded px-4 py-2 shadow transition-all"
-                  >
-                    Rejoindre
-                  </button>
-                </DialogTrigger>
-                <DialogContent>
-                  <DialogHeader>
-                    <DialogTitle>Rejoindre Kokowa</DialogTitle>
-                  </DialogHeader>
-                  <RejoindreForm />
-                </DialogContent>
-              </Dialog>
+              <button
+                onClick={() => setContactOpen(true)}
+                className="ml-4 bg-orange-500 hover:bg-orange-600 text-white font-heading font-bold uppercase tracking-tight rounded px-4 py-2 shadow transition-all"
+              >
+                Contact
+              </button>
             </nav>
 
             {/* Mobile Menu Button */}
@@ -163,20 +154,51 @@ const Header = () => {
                   ))}
                 </div>
 
-                {/* Rejoindre button in mobile menu */}
+                {/* Contact button in mobile menu */}
                 <div className="p-4 border-t border-border">
-                  <Link
-                    to="/rejoindre"
-                    className="block text-center bg-orange-500 hover:bg-orange-600 text-white font-heading font-bold uppercase tracking-tight rounded px-4 py-3 shadow transition-all"
+                  <button
+                    onClick={() => {
+                      setIsOpen(false);
+                      setContactOpen(true);
+                    }}
+                    className="block w-full text-center bg-orange-500 hover:bg-orange-600 text-white font-heading font-bold uppercase tracking-tight rounded px-4 py-3 shadow transition-all"
                   >
-                    Rejoindre
-                  </Link>
+                    Contact
+                  </button>
                 </div>
               </div>
             </motion.nav>
           </>
         )}
       </AnimatePresence>
+
+      <Dialog open={contactOpen} onOpenChange={setContactOpen}>
+        <DialogContent>
+          <DialogHeader>
+            <DialogTitle>Contactez-nous</DialogTitle>
+          </DialogHeader>
+          <div className="space-y-4 py-2">
+            <a
+              href="mailto:iman@iman.ne"
+              className="flex items-center gap-3 text-foreground transition-colors hover:text-primary"
+            >
+              <Mail size={18} className="text-primary" />
+              iman@iman.ne
+            </a>
+            <a
+              href="tel:+22795006102"
+              className="flex items-center gap-3 text-foreground transition-colors hover:text-primary"
+            >
+              <Phone size={18} className="text-primary" />
+              +227 95 00 61 02
+            </a>
+            <div className="flex items-center gap-3 text-foreground">
+              <MapPin size={18} className="text-primary" />
+              Zinder, Niger
+            </div>
+          </div>
+        </DialogContent>
+      </Dialog>
     </>
   );
 };
