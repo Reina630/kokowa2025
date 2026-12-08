@@ -24,6 +24,7 @@ const Footer = () => {
               <li><Link to="/lutteurs" className="hover:text-primary" style={{ color: '#043A3A' }}>LUTTEURS</Link></li>
               <li><Link to="/pronostics" className="hover:text-primary" style={{ color: '#043A3A' }}>LIVE SCORE</Link></li>
               <li><Link to="/chroniques" className="hover:text-primary" style={{ color: '#043A3A' }}>HISTORIQUE</Link></li>
+              <li><Link to="/actualites" className="hover:text-primary" style={{ color: '#043A3A' }}>ACTUALITÉS</Link></li>
               <li><Link to="/faq" className="hover:text-primary" style={{ color: '#043A3A' }}>FAQ</Link></li>
             </ul>
           </div>

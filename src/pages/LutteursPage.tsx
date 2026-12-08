@@ -105,10 +105,10 @@ const FighterCard = ({ fighter, onSupportSuccess }: { fighter: Fighter; onSuppor
           <h3 className="font-heading text-lg font-bold uppercase text-gray-900 mb-1 tracking-tight truncate">
             {fighter.name}
           </h3>
-          <p className="text-orange-500 text-xs flex items-center gap-1 font-semibold mb-3">
+          {/* <p className="text-orange-500 text-xs flex items-center gap-1 font-semibold mb-3">
             <MapPin size={13} />
             {fighter.region}
-          </p>
+          </p> */}
 
           <div className="flex items-center gap-1.5 text-sm mb-4">
             <Heart

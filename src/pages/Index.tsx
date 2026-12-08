@@ -282,7 +282,7 @@ const Index = () => {
 
           {/* Ligne orange avant le paragraphe */}
           <div className="font-heading text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-[#ff9900] mb-3 sm:mb-4 px-2 drop-shadow-[0_3px_12px_rgba(0,0,0,0.8)]">
-            Labou sanni no zantchan kasa ne
+            Nouvelle ère, nouveau code
           </div>
           {/* Subtitle */}
           <motion.p
@@ -395,11 +395,11 @@ const Index = () => {
                         {fighter.name}
                       </h3>
                       <div className="flex items-center justify-between gap-2 sm:gap-3 mb-1.5 sm:mb-2">
-                        <p className="text-orange-500 text-xs sm:text-sm flex items-center gap-1 font-normal truncate">
+                        {/* <p className="text-orange-500 text-xs sm:text-sm flex items-center gap-1 font-normal truncate">
                           <MapPin size={14} className="sm:hidden flex-shrink-0" />
                           <MapPin size={16} className="hidden sm:block flex-shrink-0" />
                           {fighter.region}
-                        </p>
+                        </p> */}
                       </div>
 
                       <div className="flex items-center gap-1.5 text-xs sm:text-sm mb-2.5 sm:mb-3">
@@ -857,11 +857,11 @@ const Index = () => {
                       <h4 className="font-heading text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-2 uppercase line-clamp-2">
                         {currentMatch.fighter1.name}
                       </h4>
-                      <p className="text-orange-500 text-sm sm:text-base mb-3 sm:mb-4 flex items-center justify-center gap-1">
+                      {/* <p className="text-orange-500 text-sm sm:text-base mb-3 sm:mb-4 flex items-center justify-center gap-1">
                         <MapPin size={14} className="sm:hidden" />
                         <MapPin size={16} className="hidden sm:block" />
                         {currentMatch.fighter1.region}
-                      </p>
+                      </p> */}
                       <div className="flex items-center justify-center gap-2 text-xs sm:text-sm text-gray-600 mb-3 sm:mb-4">
                         <Heart size={16} className="text-orange-500 fill-orange-500 sm:hidden" />
                         <Heart size={18} className="text-orange-500 fill-orange-500 hidden sm:block" />
@@ -912,11 +912,11 @@ const Index = () => {
                       <h4 className="font-heading text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-2 uppercase line-clamp-2">
                         {currentMatch.fighter2.name}
                       </h4>
-                      <p className="text-orange-500 text-sm sm:text-base mb-3 sm:mb-4 flex items-center justify-center gap-1">
+                      {/* <p className="text-orange-500 text-sm sm:text-base mb-3 sm:mb-4 flex items-center justify-center gap-1">
                         <MapPin size={14} className="sm:hidden" />
                         <MapPin size={16} className="hidden sm:block" />
                         {currentMatch.fighter2.region}
-                      </p>
+                      </p> */}
                       <div className="flex items-center justify-center gap-2 text-xs sm:text-sm text-gray-600 mb-3 sm:mb-4">
                         <Heart size={16} className="text-orange-500 fill-orange-500 sm:hidden" />
                         <Heart size={18} className="text-orange-500 fill-orange-500 hidden sm:block" />

@@ -53,7 +53,7 @@ const FighterPanel = ({
       <h3 className="mt-4 max-w-[12rem] break-words font-heading text-sm font-extrabold uppercase leading-[1.05] text-white [text-shadow:0_4px_14px_rgba(0,0,0,0.65)] sm:max-w-none sm:text-xl">
         {name}
       </h3>
-      {region && (
+      {false && region && (
         <p className={`mt-2 flex items-center justify-center gap-1 text-[9px] font-bold uppercase tracking-[.15em] sm:text-xs ${textAccent}`}>
           <MapPin size={10} />
           {region}

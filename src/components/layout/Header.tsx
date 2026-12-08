@@ -12,6 +12,7 @@ const navItems = [
   { label: "LUTTEURS", path: "/lutteurs" },
   { label: "LIVE SCORE", path: "/pronostics" },
   { label: "HISTORIQUE", path: "/chroniques" },
+  { label: "ACTUALITÉS", path: "/actualites" },
   { label: "FAQ", path: "/faq" },
 ];
 

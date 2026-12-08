@@ -205,7 +205,7 @@ const ChroniquesPage = () => {
                         <div className="flex flex-1 items-center justify-center gap-4">
                           <div className="text-center">
                             <div className="font-heading text-lg font-semibold text-foreground">{fight.fighter1}</div>
-                            {fight.region1 && (
+                            {false && fight.region1 && (
                               <div className="mt-0.5 flex items-center justify-center gap-1 text-xs text-muted-foreground">
                                 <MapPin size={11} /> {fight.region1}
                               </div>
@@ -214,7 +214,7 @@ const ChroniquesPage = () => {
                           <Swords size={20} className="text-primary" />
                           <div className="text-center">
                             <div className="font-heading text-lg font-semibold text-foreground">{fight.fighter2}</div>
-                            {fight.region2 && (
+                            {false && fight.region2 && (
                               <div className="mt-0.5 flex items-center justify-center gap-1 text-xs text-muted-foreground">
                                 <MapPin size={11} /> {fight.region2}
                               </div>
@@ -262,7 +262,7 @@ const ChroniquesPage = () => {
                         <div className="flex flex-col gap-2">
                           <div>
                             <span className="font-heading font-semibold text-foreground">{fight.fighter1}</span>
-                            {fight.region1 && (
+                            {false && fight.region1 && (
                               <span className="ml-2 text-xs text-muted-foreground">{fight.region1}</span>
                             )}
                           </div>
@@ -272,7 +272,7 @@ const ChroniquesPage = () => {
                           </div>
                           <div>
                             <span className="font-heading font-semibold text-foreground">{fight.fighter2}</span>
-                            {fight.region2 && (
+                            {false && fight.region2 && (
                               <span className="ml-2 text-xs text-muted-foreground">{fight.region2}</span>
                             )}
                           </div>

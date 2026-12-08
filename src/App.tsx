@@ -8,6 +8,7 @@ import LutteursPage from "./pages/LutteursPage";
 import LiveScorePage from "./pages/LiveScorePage";
 import PronosticsPage from "./pages/PronosticsPage";
 import ChroniquesPage from "./pages/ChroniquesPage";
+import ActualitesPage from "./pages/ActualitesPage";
 import FAQPage from "./pages/FAQPage";
 import RejoindrePage from "./pages/RejoindrePage";
 import NotFound from "./pages/NotFound";
@@ -26,6 +27,7 @@ const App = () => (
           <Route path="/pronostics" element={<LiveScorePage />} />
           <Route path="/live-score" element={<LiveScorePage />} />
           <Route path="/chroniques" element={<ChroniquesPage />} />
+          <Route path="/actualites" element={<ActualitesPage />} />
           <Route path="/faq" element={<FAQPage />} />
           <Route path="/rejoindre" element={<RejoindrePage />} />
           <Route path="*" element={<NotFound />} />
